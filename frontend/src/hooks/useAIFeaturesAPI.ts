@@ -4,7 +4,6 @@ import type { CreateTranslateDTO,
     CreateSummarizeResponseDTO,
     CreateRewriteDTO,
     CreateRewriteResponseDTO,
-    RewriteMode
 } from "@/types"
 import { useAuth } from "@clerk/react"
 import { API_BASE_URL } from "@/lib/utils"
